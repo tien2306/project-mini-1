@@ -1,0 +1,148 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+:root {
+  --color-1: #ffff;
+  --color-2: #000000;
+  --color-text: #bbbbbb;
+  --color-bg: #efefef;
+  --color-text1: #777777;
+
+  --font: "DM Sans", sans-serif;
+}
+
+body {
+  font-family: var(--font);
+}
+
+p,
+h3 {
+  font-size: 17.6px;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 48px;
+}
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style-type: none;
+}
+
+/* container */
+.container {
+  display: flex;
+  width: 100%;
+  max-width: 1140px;
+  margin-left: auto;
+  margin-right: auto;
+}
+@media screen and (max-width: 1199.98px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+@media screen and (max-width: 991.98px) {
+  .container {
+    max-width: 720px;
+  }
+}
+
+@media screen and (max-width: 767.98px) {
+  .container {
+    max-width: 540px;
+  }
+}
+
+@media screen and (max-width: 575.98px) {
+  .container {
+    max-width: 100%;
+  }
+}
+/* end container */
+
+/* button */
+.button {
+  background: var(--color-text);
+  color: #fff;
+  padding: 20px 40px;
+  border-radius: 5px;
+  font-size: 20px;
+  border: 2px solid var(--color-text);
+  display: inline-block;
+}
+
+.button:hover {
+  color: var(--color-text);
+  background: #ffff;
+}
+
+.button-one {
+  background: #f7dac5;
+  border: 2px solid #f7dac5;
+  color: #1b2026;
+  box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.2);
+  transition: all 0.6s;
+  /* transition: (gì thay đổi) (mất bao lâu) (chuyển động thế nào); */
+}
+
+.button-one:hover {
+  background: var(--color-1);
+  border: 2px solid var(--color-1);
+  color: #1b2026;
+  box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.2);
+  transform: scale(1.1);
+}
+
+.button-two {
+  background-color: transparent;
+  border: 2px solid #464646;
+  color: var(--color-1);
+  transition: all 0.6s;
+  /* transition: (gì thay đổi) (mất bao lâu) (chuyển động thế nào); */
+}
+
+.button-two:hover {
+  background-color: #f7dac5;
+  border: 2px solid #f7dac5;
+  color: var(--color-2);
+  transform: scale(1.1);
+}
+
+.button-three {
+  background: #000000d2;
+  border: 2px solid #000000d2;
+  color: #fff;
+  box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.2);
+  transition: all 0.6s;
+  /* transition: (gì thay đổi) (mất bao lâu) (chuyển động thế nào); */
+}
+
+.button-three:hover {
+  background-color: var(--color-2);
+  border: 2px solid var(--color-2);
+  color: var(--color-1);
+  transform: scale(1.1);
+}
+
+.button-four {
+  background: #000000d2;
+  border: 2px solid #000000d2;
+  color: #fff;
+  box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.2);
+  transition: all 0.6s;
+  /* transition: (gì thay đổi) (mất bao lâu) (chuyển động thế nào); */
+}
+
+.button-four:hover {
+  background-color: #f7dac5;
+  border: 2px solid #f7dac5;
+  color: var(--color-2);
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+/* end button */
